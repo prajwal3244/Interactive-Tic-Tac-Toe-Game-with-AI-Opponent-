@@ -1,0 +1,13 @@
+# 🎮 Tic-Tac-Toe Game (Tkinter GUI)
+
+## Features
+- Two-player mode
+- Player vs AI mode
+- Scoreboard tracking wins and draws
+- Simple and colorful Tkinter interface
+
+## How to Run
+1. Install Python 3.x
+2. Run:
+   ```bash
+   python tic_tac_toe_gui.py
